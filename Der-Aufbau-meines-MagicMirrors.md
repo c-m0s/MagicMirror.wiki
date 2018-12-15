@@ -21,6 +21,8 @@ Dazu habe ich eine
 
 ein 
 - Gehäuse für den Pi.
+Z.B. diese hier: [Raspberry Pi (Model B) case with 75mm VESA mount](https://www.thingiverse.com/make:436599) auf Thingivers, zum selbstausdrucken.
+![Foto des Gehäuses auf Thingivers.](https://cdn.thingiverse.com/renders/16/2d/f8/1a/88/5d6d8cf8748def4ec1ea9aec8b9bf272_preview_featured.JPG)
 
 ## Aus dem Display wird ein Spiegel
 Lange hatte ich den Monitor ohne Verkleidung im Badezimmer hängen, da ich online keine Möglichkeit gefunden habe einen halbdurchlässigen Spiegel zu bestellen. Ein lokaler Glaserladen in meiner Nähe hat leider am Telefon immer auf Email verwiesen und  dann auf Emails nicht reagiert.
@@ -30,3 +32,5 @@ Nun habe ich das Projekt aber wieder begonnen und Zeit gefunden mal einen andere
 Seit kurzem habe ich nun endlich einen “Spionagespiegel” vom Glaser in der Stadt, um den Monitor zu verkleiden. Bisher habe ich den Spiegel nur diavorgehalten, und das das sieht supergut aus, muss ich sagen. Sehr edel und es versteckt/kaschiert diese Technik tatsächlich sehr gut. 
 Sehr nun muss ich das ganze nur noch vor den Monitor montieren. Kleben alleine vertraue ich nicht, weil der Spiegel ziemlich schwer ist.
 Das ist das nächste ToDo.
+
+* [ ] Spiegel vor dem Display befestigen.
