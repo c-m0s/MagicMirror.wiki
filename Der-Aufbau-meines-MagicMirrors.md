@@ -5,7 +5,7 @@ MagicMirror
 # Der Aufbau meines Magic Displays
 bei mir läuft die Software auf einem 
 - Raspberry Pi 2 Model B (läuft auch auf RaspPi 3) [Raspberry Pi](https://github.com/MichMich/MagicMirror#raspberry-pi)
-- mit 4GB SD-Karte (microSD)
+- mit 8GB SD-Karte (microSD)
 und hängt im Wlan.
 
 Der Pi benötigt eine Stromversorgung - 5V, min. 2A (für stabilen Pi-Betrieb) auf MicroUSB.
