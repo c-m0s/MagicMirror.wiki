@@ -1,7 +1,7 @@
 MagicMirror
 
-# [Die Idee, im Original](http://michaelteeuw.nl/post/80391333672/magic-mirror-part-i-the-idea-the-mirror)
-
+# Die Idee, im Original
+Der Ur-MagicMirror von michaelteeuw auf seinem Blog: [Magic Mirror](http://michaelteeuw.nl/post/80391333672/magic-mirror-part-i-the-idea-the-mirror)
 # Der Aufbau meines Magic Displays
 bei mir läuft die Software auf einem 
 - Raspberry Pi 2 Model B (läuft auch auf RaspPi 3) [Raspberry Pi](https://github.com/MichMich/MagicMirror#raspberry-pi)
