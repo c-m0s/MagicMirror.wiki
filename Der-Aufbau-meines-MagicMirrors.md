@@ -4,23 +4,26 @@ MagicMirror
 Der Ur-MagicMirror von michaelteeuw auf seinem Blog: [Magic Mirror](http://michaelteeuw.nl/post/80391333672/magic-mirror-part-i-the-idea-the-mirror)
 # Der Aufbau meines Magic Displays
 bei mir läuft die Software auf einem 
-- Raspberry Pi 2 Model B (läuft auch auf RaspPi 3) [Raspberry Pi](https://github.com/MichMich/MagicMirror#raspberry-pi)
-- mit 8GB SD-Karte (microSD)
-und hängt im Wlan.
+*  Raspberry Pi 2 Model B (läuft auch auf RaspPi 3) [Raspberry Pi](https://github.com/MichMich/MagicMirror#raspberry-pi)
+*  mit 8GB SD-Karte (microSD)
+
+
+und hängt im Wlan, durch einen
+*  Edimax EW-7811UN Wireless USB Adapter, 150 Mbit/s, IEEE802.11b.
 
 Der Pi benötigt eine Stromversorgung - 5V, min. 2A (für stabilen Pi-Betrieb) auf MicroUSB.
-Ich hole diese aus dem Monitor, denn ich habe mir einen Monitor gesucht, der über ein USB-Hub verfügt, das genug Power hat (ein alter Dell 19 Zoll, den ich vertikal nutze) . Somit kann ich Monitor und Pi über den Monitor-Powerknopf betätigen, da dieser auch das USB-Hub ein- und ausschaltet. Das kann man natürlich auch anders machen. [Z.B. hier.](http://michaelteeuw.nl/post/82565319113/magic-mirror-part-iv-install-the-hardware)
+Ich hole diese aus dem Monitor, denn ich habe mir einen Monitor gesucht, der über ein USB-Hub verfügt, das genug Power hat (ein alter Dell 19 Zoll, den ich vertikal nutze). Somit kann ich Monitor und Pi über den Monitor-Powerknopf betätigen, da dieser auch das USB-Hub ein- und ausschaltet. Das kann man natürlich auch anders machen. [Z.B. hier.](http://michaelteeuw.nl/post/82565319113/magic-mirror-part-iv-install-the-hardware)
 
 Dann braucht es noch eine Videosignal-Verbindung von Pi zum Monitor, Pi-Ausgang ist HDMI, und mit Adapter oder spezielle. Kabel geht man auf den Monitor, bei mir DVI.
 
-- HDMI-Kabel [z.B. deleyCON 0,5m HDMI Kabel   SLIM   High Speed mit Ethernet (Neuster Standard)   3D   4K](https://www.amazon.de/dp/B0098HD6SY/ref=cm_sw_em_r_mt_dp_U_bXkfCb9QGX8R4)
-- HDMI-auf-DVI-Adapter [z.B. Rankie DVI auf HDMI Adapter, Vergoldet 1080P HDTV Konverter, 2 Stück, Schwarz von Rankie-Direct UK](https://www.amazon.de/dp/B00ZMVGTA2/ref=cm_sw_em_r_mt_dp_U_eXkfCbB1V1W4N)
+*  HDMI-Kabel [z.B. deleyCON 0,5m HDMI Kabel   SLIM   High Speed mit Ethernet (Neuster Standard)   3D   4K](https://www.amazon.de/dp/B0098HD6SY/ref=cm_sw_em_r_mt_dp_U_bXkfCb9QGX8R4)
+*  HDMI-auf-DVI-Adapter [z.B. Rankie DVI auf HDMI Adapter, Vergoldet 1080P HDTV Konverter, 2 Stück, Schwarz von Rankie-Direct UK](https://www.amazon.de/dp/B00ZMVGTA2/ref=cm_sw_em_r_mt_dp_U_eXkfCbB1V1W4N)
 
 Dazu habe ich eine 
-- Monitorhalterung [z.B. RICOO Monitorhalterung Monitor Wandhalterung Starr F0311 Universal LCD TV TFT Flach Wand Halterung](https://www.amazon.de/dp/B00PC7G28K/ref=cm_sw_em_r_mt_dp_U_2zkfCb4DYMNBW)
+*  Monitorhalterung [z.B. RICOO Monitorhalterung Monitor Wandhalterung Starr F0311 Universal LCD TV TFT Flach Wand Halterung](https://www.amazon.de/dp/B00PC7G28K/ref=cm_sw_em_r_mt_dp_U_2zkfCb4DYMNBW)
 
 ein 
-- Gehäuse für den Pi.
+*  Gehäuse für den Pi.
 Z.B. diese hier: [Raspberry Pi (Model B) case with 75mm VESA mount](https://www.thingiverse.com/make:436599) auf Thingivers, zum selbstausdrucken.
 ![Foto des Gehäuses auf Thingivers.](https://cdn.thingiverse.com/renders/16/2d/f8/1a/88/5d6d8cf8748def4ec1ea9aec8b9bf272_preview_featured.JPG)
 
