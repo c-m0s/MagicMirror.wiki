@@ -37,21 +37,15 @@ Die Software für den RPi wurde von [michaelteeuw](http://michaelteeuw.nl) als o
 ![](https://live.staticflickr.com/65535/48338118702_9a25af4e7c_z.jpg)
 
 ## Aus dem Display wird ein Spiegel
-Lange hatte ich den Monitor ohne Verkleidung im Badezimmer hängen, da ich online keine Möglichkeit gefunden habe einen halbdurchlässigen Spiegel zu bestellen. Ein lokaler Glaserladen in meiner Nähe hat leider am Telefon immer auf Email verwiesen und  dann auf Emails nicht reagiert.
-Lange dachte ich der Monitor wäre auch ohne Cover wäre "gut-genug" (meine Frau hat ihn so akzeptiert). 
-Nun habe ich das Projekt aber wieder begonnen und Zeit gefunden mal einen anderen lokalen Glaser zu suchen und anzusteuern (Baumarkt konnte auch nicht helfen).
+Lange hatte ich den Monitor ohne Verkleidung im Badezimmer hängen, da ich online keine Möglichkeit gefunden habe einen halbdurchlässigen Spiegel zu bestellen. Ein lokaler Glaserladen in meiner Nähe hat leider am Telefon immer auf Email verwiesen und  dann auf Emails mehrfach nicht reagiert (*grrrr*).
+Lange habe ich mir eingeredet der Monitor wäre auch ohne Cover wäre "gut-genug" (meine Frau hat ihn so akzeptiert). Doch nun habe ich das Projekt aber wieder begonnen und Zeit gefunden mal einen anderen lokalen Glaser zu suchen und anzusteuern (Baumarkt konnte auch nicht helfen).
 
-Seit kurzem habe ich nun endlich einen “Spionagespiegel” vom Glaser in der Stadt, um den Monitor zu verkleiden. Bisher habe ich den Spiegel nur diavorgehalten, und das das sieht supergut aus, muss ich sagen. Sehr edel und es versteckt/kaschiert diese Technik tatsächlich sehr gut. 
-Sehr nun muss ich das ganze nur noch vor den Monitor montieren. Kleben alleine vertraue ich nicht, weil der Spiegel ziemlich schwer ist.
-Das ist das nächste ToDo.
-
-* [x] Spiegel vor dem Display befestigen.
-
-Der Spiegel wurde vom Glaser ist auf die Außenmaße des Monitors zugeschnitten. Mit transparentem Silikon aus dem Baumarkt habe ich den Spiegel von vorne auf den dünnen Kunststoffrahmen des Monitors geklebt. 
-
+Seit kurzem habe ich nun endlich einen “Spionagespiegel” vom Glaser in der Stadt, um den Monitor zu verkleiden.   Der Spiegel wurde vom Glaser ist auf die Außenmaße des Monitors zugeschnitten. Mit transparentem Silikon aus dem Baumarkt habe ich den Spiegel von vorne auf den dünnen Kunststoffrahmen des Monitors geklebt. 
 Da hierdurch die Bedienelemente des Monitors unzugänglicheren, habe ich mit ein 
 *  [Kaltgerätekabel mit Schalter](https://www.google.de/aclk?sa=l&ai=DChcSEwjm8by_oMbjAhXN5ZoKHWmqB2AYABAbGgJsbQ&sig=AOD64_0VLAdNTuRjuokNoCXbTrCBNAMrnw&ctype=5&q=&ved=0ahUKEwjd0rm_oMbjAhUHWZoKHS0eDQ0QpysIMA&adurl=) ergänzt, um eine einfache Möglichkeit zu haben das Display ein- und auszuschalten.
 
 ## Das Ergebnis:
+
+Das ganze sieht sehr edel aus und der Spiegel versteckt/kaschiert viele Details der Technik tatsächlich sehr gut.
 
 ![Mein Ergebnis: Magically.](https://live.staticflickr.com/65535/48338118787_201f800b0b_z.jpg)
