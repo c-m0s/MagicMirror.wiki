@@ -33,7 +33,8 @@ Z.B. diese hier: [Raspberry Pi (Model B) case with 75mm VESA mount](https://www.
 
 ## Die MagicMirror-Software
 Die Software für den RPi wurde von [michaelteeuw](http://michaelteeuw.nl) als open source veröffentlicht und zur Smart Mirror Platform ausgebaut: [MagicMirror²](https://github.com/MichMich/MagicMirror). Dem kann man einfach folgen. Es gibt hier auch eine große Zahl von [Third-Party-Modulen](https://github.com/MichMich/MagicMirror/wiki/3rd-party-modules), die sich einfach integrieren lassen.
-![](https://flic.kr/p/2gDtuBG)
+
+![](https://live.staticflickr.com/65535/48338118702_9a25af4e7c_z.jpg)
 
 ## Aus dem Display wird ein Spiegel
 Lange hatte ich den Monitor ohne Verkleidung im Badezimmer hängen, da ich online keine Möglichkeit gefunden habe einen halbdurchlässigen Spiegel zu bestellen. Ein lokaler Glaserladen in meiner Nähe hat leider am Telefon immer auf Email verwiesen und  dann auf Emails nicht reagiert.
@@ -47,3 +48,10 @@ Das ist das nächste ToDo.
 * [x] Spiegel vor dem Display befestigen.
 
 Der Spiegel wurde vom Glaser ist auf die Außenmaße des Monitors zugeschnitten. Mit transparentem Silikon aus dem Baumarkt habe ich den Spiegel von vorne auf den dünnen Kunststoffrahmen des Monitors geklebt. 
+
+Da hierdurch die Bedienelemente des Monitors unzugänglicheren, habe ich mit ein 
+*  [Kaltgerätekabel mit Schalter](https://www.google.de/aclk?sa=l&ai=DChcSEwjm8by_oMbjAhXN5ZoKHWmqB2AYABAbGgJsbQ&sig=AOD64_0VLAdNTuRjuokNoCXbTrCBNAMrnw&ctype=5&q=&ved=0ahUKEwjd0rm_oMbjAhUHWZoKHS0eDQ0QpysIMA&adurl=) ergänzt, um eine einfache Möglichkeit zu haben das Display ein- und auszuschalten.
+
+## Das Ergebnis:
+
+![Mein Ergebnis: Magically.](https://live.staticflickr.com/65535/48338118787_201f800b0b_z.jpg)
