@@ -33,6 +33,7 @@ Z.B. diese hier: [Raspberry Pi (Model B) case with 75mm VESA mount](https://www.
 
 ## Die MagicMirror-Software
 Die Software für den RPi wurde von [michaelteeuw](http://michaelteeuw.nl) als open source veröffentlicht und zur Smart Mirror Platform ausgebaut: [MagicMirror²](https://github.com/MichMich/MagicMirror). Dem kann man einfach folgen. Es gibt hier auch eine große Zahl von [Third-Party-Modulen](https://github.com/MichMich/MagicMirror/wiki/3rd-party-modules), die sich einfach integrieren lassen.
+![](https://flic.kr/p/2gDtuBG)
 
 ## Aus dem Display wird ein Spiegel
 Lange hatte ich den Monitor ohne Verkleidung im Badezimmer hängen, da ich online keine Möglichkeit gefunden habe einen halbdurchlässigen Spiegel zu bestellen. Ein lokaler Glaserladen in meiner Nähe hat leider am Telefon immer auf Email verwiesen und  dann auf Emails nicht reagiert.
