@@ -40,4 +40,6 @@ Seit kurzem habe ich nun endlich einen “Spionagespiegel” vom Glaser in der S
 Sehr nun muss ich das ganze nur noch vor den Monitor montieren. Kleben alleine vertraue ich nicht, weil der Spiegel ziemlich schwer ist.
 Das ist das nächste ToDo.
 
-* [ ] Spiegel vor dem Display befestigen.
+* [x] Spiegel vor dem Display befestigen.
+
+Der Spiegel wurde vom Glaser ist auf die Außenmaße des Monitors zugeschnitten. Mit transparentem Silikon aus dem Baumarkt habe ich den Spiegel von vorne auf den dünnen Kunststoffrahmen des Monitors geklebt. 
