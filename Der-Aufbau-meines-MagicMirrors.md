@@ -1,20 +1,24 @@
 MagicMirror
 
 # Die Idee, im Original
-Der Ur-MagicMirror von michaelteeuw auf seinem Blog: [Magic Mirror](http://michaelteeuw.nl/post/80391333672/magic-mirror-part-i-the-idea-the-mirror)
+Der Ur-MagicMirror von michaelteeuw in seinem Blog: [Magic Mirror](http://michaelteeuw.nl/post/80391333672/magic-mirror-part-i-the-idea-the-mirror)
 # Der Aufbau meines Magic Displays
-bei mir läuft die Software auf einem 
-*  Raspberry Pi 2 Model B (läuft auch auf RaspPi 3) [Raspberry Pi](https://github.com/MichMich/MagicMirror#raspberry-pi)
+bei mir läuft die Software schon eine Weile und daher auf einem 
+*  Raspberry Pi 2 Model B (läuft natürlich auch auf RaspPi 3) [Raspberry Pi](https://github.com/MichMich/MagicMirror#raspberry-pi)
 *  mit 8GB SD-Karte (microSD)
-
 
 und hängt im Wlan, durch einen
 *  Edimax EW-7811UN Wireless USB Adapter, 150 Mbit/s, IEEE802.11b.
 
 Der Pi benötigt eine Stromversorgung - 5V, min. 2A (für stabilen Pi-Betrieb) auf MicroUSB.
-Ich hole diese aus dem Monitor, denn ich habe mir einen Monitor gesucht, der über ein USB-Hub verfügt, das genug Power hat (ein alter Dell 19 Zoll, den ich vertikal nutze). Somit kann ich Monitor und Pi über den Monitor-Powerknopf betätigen, da dieser auch das USB-Hub ein- und ausschaltet. Das kann man natürlich auch anders machen. [Z.B. hier.](http://michaelteeuw.nl/post/82565319113/magic-mirror-part-iv-install-the-hardware)
 
-Dann braucht es noch eine Videosignal-Verbindung von Pi zum Monitor, Pi-Ausgang ist HDMI, und mit Adapter oder spezielle. Kabel geht man auf den Monitor, bei mir DVI.
+Ich bekomme diese aus dem Monitor, denn ich habe mir einen Monitor ausgesucht, der über ein USB-Hub verfügt, das genug Power hat (ein alter Dell 19 Zoll, den ich vertikal nutze). 
+
+*  [Dell UltraSharp 1907FP](https://www.ebay.de/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=Dell+UltraSharp+1907FP&_sacat=0)
+
+Somit kann ich Monitor und Pi über den Monitor-Powerknopf ein- und ausschalten, da dieser auch das USB-Hub ein- und ausschaltet und dadurch den RPi. Das kann man natürlich auch anders machen. [Z.B. hier.](http://michaelteeuw.nl/post/82565319113/magic-mirror-part-iv-install-the-hardware)
+
+Dann braucht es noch eine Videosignal-Verbindung von Pi zum Monitor, Pi-Ausgang ist HDMI und mit Adapter oder speziellen Kabel geht man auf den Monitor, bei mir DVI.
 
 *  HDMI-Kabel [z.B. deleyCON 0,5m HDMI Kabel   SLIM   High Speed mit Ethernet (Neuster Standard)   3D   4K](https://www.amazon.de/dp/B0098HD6SY/ref=cm_sw_em_r_mt_dp_U_bXkfCb9QGX8R4)
 *  HDMI-auf-DVI-Adapter [z.B. Rankie DVI auf HDMI Adapter, Vergoldet 1080P HDTV Konverter, 2 Stück, Schwarz von Rankie-Direct UK](https://www.amazon.de/dp/B00ZMVGTA2/ref=cm_sw_em_r_mt_dp_U_eXkfCbB1V1W4N)
