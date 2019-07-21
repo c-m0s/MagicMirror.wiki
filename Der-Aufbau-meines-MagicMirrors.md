@@ -23,13 +23,16 @@ Dann braucht es noch eine Videosignal-Verbindung von Pi zum Monitor, Pi-Ausgang 
 *  HDMI-Kabel [z.B. deleyCON 0,5m HDMI Kabel   SLIM   High Speed mit Ethernet (Neuster Standard)   3D   4K](https://www.amazon.de/dp/B0098HD6SY/ref=cm_sw_em_r_mt_dp_U_bXkfCb9QGX8R4)
 *  HDMI-auf-DVI-Adapter [z.B. Rankie DVI auf HDMI Adapter, Vergoldet 1080P HDTV Konverter, 2 Stück, Schwarz von Rankie-Direct UK](https://www.amazon.de/dp/B00ZMVGTA2/ref=cm_sw_em_r_mt_dp_U_eXkfCbB1V1W4N)
 
-Dazu habe ich eine 
+An die Wand gebracht habe ich das Display hiermit:
 *  Monitorhalterung [z.B. RICOO Monitorhalterung Monitor Wandhalterung Starr F0311 Universal LCD TV TFT Flach Wand Halterung](https://www.amazon.de/dp/B00PC7G28K/ref=cm_sw_em_r_mt_dp_U_2zkfCb4DYMNBW)
 
-ein 
+Dazu habe ich den Pi in ein gedrucktes Gehäuse gesteckt und einfach hinter das Display geklemmt: 
 *  Gehäuse für den Pi.
 Z.B. diese hier: [Raspberry Pi (Model B) case with 75mm VESA mount](https://www.thingiverse.com/make:436599) auf Thingivers, zum selbstausdrucken.
 ![Foto des Gehäuses auf Thingivers.](https://cdn.thingiverse.com/renders/16/2d/f8/1a/88/5d6d8cf8748def4ec1ea9aec8b9bf272_preview_featured.JPG)
+
+## Die MagicMirror-Software
+Die Software für den RPi wurde von [michaelteeuw](http://michaelteeuw.nl) als open source veröffentlicht und zur Smart Mirror Platform ausgebaut: [MagicMirror²](https://github.com/MichMich/MagicMirror). Dem kann man einfach folgen. Es gibt hier auch eine große Zahl von [Third-Party-Modulen](https://github.com/MichMich/MagicMirror/wiki/3rd-party-modules), die sich einfach integrieren lassen.
 
 ## Aus dem Display wird ein Spiegel
 Lange hatte ich den Monitor ohne Verkleidung im Badezimmer hängen, da ich online keine Möglichkeit gefunden habe einen halbdurchlässigen Spiegel zu bestellen. Ein lokaler Glaserladen in meiner Nähe hat leider am Telefon immer auf Email verwiesen und  dann auf Emails nicht reagiert.
