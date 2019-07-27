@@ -1,4 +1,4 @@
-|   |   |   |   |   |
+| Ding | konkretes Beispiel |   |   | Bild |
 |---|---|---|---|---|
 | Raspberry Pi 2 Model B  |   |   |   | <img src="https://www.raspberrypi.org/homepage-9df4b/static/fb5ac6aeb0846cf50b466739c8e68327/bc3a8/162f80fba36c0749bc2d8e04f40e8b12c030c50d_raspberry-pi-2-1-1621x1080.jpg" width="200">  |
 | 8GB SD-Karte (microSD) class 4  |   |   |   | <img src="https://5.imimg.com/data5/IW/NM/MY-29675550/sandisk-class-4-microsdhc-memory-card-288gb-29-500x500.jpeg" width="150">  |
