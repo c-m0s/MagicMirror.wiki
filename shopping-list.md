@@ -6,6 +6,7 @@
 |  Screen with USB-Hub | Dell UltraSharp 1907FP  |   |   | <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRq2NvmmWuDKsSM6wVb7F5COToll9ZTq097q-wh6kjANJUV3I4FYQ&usqp=CAc" width="200">  |
 |  HDMI-Kabel |  deleyCON 0,5m HDMI Kabel SLIM High Speed mit Ethernet (Neuster Standard) 3D 4K |   |   | <img src="https://www.deleycon.de/wp-content/uploads/2017/11/4377_01-500x500.jpg" width="200">  |
 | HDMI-auf-DVI-Adapter  |  Rankie DVI auf HDMI Adapter, Vergoldet 1080P HDTV Konverter, 2 Stück, Schwarz von Rankie-Direct UK |   |   | <img src="https://strawpoll.de/hdmi-dvi-adapter/photos/dvi-i-zu-hdmi.jpg" width="200">  |
+| USB to Micro-USB-Kabel (Power für RPi)  |   |   |   |   |
 | Monitorhalterung | RICOO Monitorhalterung Monitor Wandhalterung Starr F0311 Universal LCD TV TFT Flach Wand Halterung  |   |   |  <img src="https://images-na.ssl-images-amazon.com/images/I/71ZVAWZwjVL._SL1500_.jpg" width="200"> |
 | Kaltgerätekabel mit Schalter  | IEC 320 C14 to C13 with On/Off switch 30D  |   |   | <img src="https://github.com/c-m0s/MagicMirror/blob/master/images/c13-with-switch_s-l640.jpg" width="200">  |
 |   |   |   |   |   |
