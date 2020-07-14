@@ -20,3 +20,9 @@ exit with >Ctrl-O< to save and >Ctrl-X< to exit the file. reboot [ ' sudo reboot
 >     Start the application: `npm run start`
 
 --> clean and fresh MagicMirror up and running.
+
+
+install modules: 
+
+- [ ] [MMM-DWD-WarnWeather](https://github.com/LukeSkywalker92/MMM-DWD-WarnWeather)
+- [ ] [MMM-MyCommute](https://github.com/qistoph/MMM-MyCommute)
