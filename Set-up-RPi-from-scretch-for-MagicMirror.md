@@ -26,3 +26,4 @@ install modules:
 
 - [ ] [MMM-DWD-WarnWeather](https://github.com/LukeSkywalker92/MMM-DWD-WarnWeather)
 - [ ] [MMM-MyCommute](https://github.com/qistoph/MMM-MyCommute)
+- [ ] [KirAsh4/calendar_monthly](https://github.com/KirAsh4/calendar_monthly/)
