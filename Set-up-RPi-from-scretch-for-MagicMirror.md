@@ -22,8 +22,13 @@ exit with >Ctrl-O< to save and >Ctrl-X< to exit the file. reboot [ ' sudo reboot
 --> clean and fresh MagicMirror up and running.
 
 
-install modules: 
+## install modules: 
 
 - [ ] [MMM-DWD-WarnWeather](https://github.com/LukeSkywalker92/MMM-DWD-WarnWeather)
+--> do Use WarnCellID instead of region (see MMM-DWD-Warnwether - Issue #15)
 - [ ] [MMM-MyCommute](https://github.com/qistoph/MMM-MyCommute)
 - [ ] [KirAsh4/calendar_monthly](https://github.com/KirAsh4/calendar_monthly/)
+
+
+## install autostart for Mirror
+- [ ]  https://github.com/MichMich/MagicMirror/wiki/Auto-Starting-MagicMirror
