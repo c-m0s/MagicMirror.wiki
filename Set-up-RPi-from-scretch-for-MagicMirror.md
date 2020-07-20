@@ -13,6 +13,8 @@ exit with >Ctrl-O< to save and >Ctrl-X< to exit the file. reboot [ ' sudo reboot
 >     Download and install the latest Node.js version:
 >     `curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -`
 >     `sudo apt install -y nodejs`
+
+
 >     Clone the repository and check out the master branch: `git clone https://github.com/MichMich/MagicMirror`
 >     Enter the repository: `cd MagicMirror/`
 >     Install the application: `npm install`
@@ -32,3 +34,4 @@ exit with >Ctrl-O< to save and >Ctrl-X< to exit the file. reboot [ ' sudo reboot
 
 ## install autostart for Mirror
 - [ ]  https://github.com/MichMich/MagicMirror/wiki/Auto-Starting-MagicMirror
+- [ ]  https://forum.magicmirror.builders/topic/4656/auto-start-does-not-work/6
